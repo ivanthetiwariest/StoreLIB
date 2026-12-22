@@ -12,7 +12,7 @@ The API is simple too! Use `createdb()` to create a database, `setcolumns()` to 
 
 ### Example
 
-```
+```python
 import storelib
 
 storelib.createdb("Students")
@@ -39,3 +39,8 @@ StoreLIB is still under development, and there's a bunch of stuff I'm working on
 - **Empty databases:** Handling databases with no rows or columns.
 - **Automatic saving:** Making every cell edit save immediately.
 - **Data integrity:** Making sure nothing gets lost or corrupted when saving and loading.
+
+Update: IT'S LIVE ON PyPI! Use ```pip install StoreLIB``` and in python:
+```python
+import StoreLIB
+```
