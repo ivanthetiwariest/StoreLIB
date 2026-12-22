@@ -25,3 +25,8 @@ package-dir = {"" = "src"}
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[project.urls]
+Homepage = "https://github.com/ivanthetiwariest/StoreLIB"
+Repository = "https://github.com/ivanthetiwariest/StoreLIB"
+Issues = "https://github.com/ivanthetiwariest/StoreLIB/issues"
