@@ -205,8 +205,16 @@ def setcolumns(count, definition):
     if len(new_headers) != count:
         raise ValueError("Column count does not match headers")
 
+    new_columns = columns[:count]
+
+    while len(new_columns) < count:
+        new_columns.append(Column(len(new_columns)))
+
+    for column in new_columns:
+        column.data = (column.data + [""] * ROW_COUNT)[:ROW_COUNT]
+
     headers = new_headers
-    columns = [Column(i) for i in range(count)]
+    columns = new_columns
 
     save()
 
