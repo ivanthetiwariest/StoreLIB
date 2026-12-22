@@ -22,4 +22,7 @@ classifiers = [
 ]
 
 [tool.setuptools]
-py-modules = ["storelib"]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
