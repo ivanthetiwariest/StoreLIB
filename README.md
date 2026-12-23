@@ -13,34 +13,34 @@ The API is simple too! Use `createdb()` to create a database, `setcolumns()` to 
 ### Example
 
 ```python
-import storelib
+import StoreLIB
+StoreLIB.createdb("Test")
+StoreLIB.setcolumns(3, "Name\nAge\nFavourite OS")
+StoreLIB.changerowcount(5)
 
-storelib.createdb("Students")
-storelib.setcolumns(3, "Student\nRoll\nAttendance")
-storelib.changerowcount(10)
+StoreLIB.columns[0].line[0] = "Ivan"
+StoreLIB.columns[1].line[0] = "15"
+StoreLIB.columns[2].line[0] = "ArchLinux"
 
-storelib.columns[0].line[0] = "Ivan"
-storelib.columns[1].line[0] = "01"
-storelib.columns[2].line[0] = "Present"
+StoreLIB.columns[0].line[1] = "AirGuy"  # Couldn't think up anything else
+StoreLIB.columns[1].line[1] = "12"
+StoreLIB.columns[2].line[1] = "Debian"
+
+# Reload the database
+StoreLIB.loaddb("Test")
+
+print(StoreLIB.columns[0].line[0])
+print(StoreLIB.columns[2].line[1])
+
 ```
 
 And yes, there's even an `easter()` function. Because every project deserves a little fun!
 
 ## Current Issues
 
-StoreLIB is still under development, and there's a bunch of stuff I'm working on:
+StoreLIB is fully functional, but there's always room for improvement!
 
-- **Special characters:** Making sure `|`, quotation marks, and other characters don't break the database.
-- **Newlines:** Getting line breaks to work inside cells.
-- **Loading databases:** Making sure databases load correctly, even with complicated cell contents.
-- **Table formatting:** Keeping the TXT files readable while supporting more types of data.
-- **Column widths:** Making each column adjust to its own contents.
-- **Changing row counts:** Making sure existing data survives when rows are added or removed.
-- **Empty databases:** Handling databases with no rows or columns.
-- **Automatic saving:** Making every cell edit save immediately.
-- **Data integrity:** Making sure nothing gets lost or corrupted when saving and loading.
+- **Error handling:** More improvements are needed to handle unexpected file contents and saving errors.
+- **Testing:** StoreLIB still needs a comprehensive test suite to catch bugs and prevent regressions.
 
-Update: IT'S LIVE ON PyPI! Use ```pip install StoreLIB``` and in python:
-```python
-import StoreLIB
-```
+StoreLIB already supports special-character escaping, newline support, automatic saving, dynamic column widths, row-count changes, and empty database support.

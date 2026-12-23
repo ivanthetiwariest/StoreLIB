@@ -1,0 +1,9 @@
+LICENSE
+README.md
+pyproject.toml
+src/StoreLIB/StoreLIB.py
+src/StoreLIB/__init__.py
+src/StoreLIB.egg-info/PKG-INFO
+src/StoreLIB.egg-info/SOURCES.txt
+src/StoreLIB.egg-info/dependency_links.txt
+src/StoreLIB.egg-info/top_level.txt
